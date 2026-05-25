@@ -1,0 +1,11 @@
+customtkinter
+pillow
+speechrecognition
+pyttsx3
+google-generativeai
+pywhatkit
+pyautogui
+opencv-python
+face_recognition
+requests
+pyaudio
